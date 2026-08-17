@@ -1,4 +1,4 @@
-# Hidden-Role Multi-Agent Learning and Game Theory
+# The Traitors (Hidden-Role Multi-Agent Learning and Game Theory)
 
 A partially observable, multi-agent social-deduction simulation inspired by hidden-role games such as *The Traitors*, *Mafia*, and *Werewolf*.
 
